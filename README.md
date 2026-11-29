@@ -29,7 +29,6 @@ The ports were built, installed and tested successfully on the above laptop. No 
 ## Source layout and provenance
 
 ```text
-freebsd-goodix533c-fingerprint/
   README.md
   security/
     libfprint-goodix533c/
