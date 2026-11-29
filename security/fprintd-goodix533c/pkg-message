@@ -1,0 +1,10 @@
+[
+{ type: install
+  message: <<EOM
+Experimental Goodix 27c6:533c support. Keep the matching custom libfprint
+and fprintd packages together. Test enrollment and verification before
+changing PAM policies. Installation does not change PAM or sensor firmware.
+Suspend/resume has not been validated on FreeBSD.
+EOM
+}
+]
